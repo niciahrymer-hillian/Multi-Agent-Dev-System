@@ -23,7 +23,7 @@ Two goals at once: **understand concurrency** (agents running in parallel, coord
 Agents **test and critique each other** (implementer ↔ tester, reviewer over both), coordinated by the PM.
 
 ## The concurrency angle (learning goal)
-Agents run **concurrently** (async / parallel workers) — so this is a real lesson in coordination, shared-state safety, and avoiding races/deadlocks between workers. The same locking ideas appear in the Entrada unit-application rule.
+Agents run **concurrently** (async / parallel workers) — so this is a real lesson in coordination, shared-state safety, and avoiding races/deadlocks between workers. The same locking ideas appear in the unit-application concurrency rule in my Chain G work.
 
 ## Tech (planned)
 Python + asyncio for concurrent orchestration; Claude (latest model) for each agent role via the claude-api patterns; a shared task/state store. Human-in-the-loop checkpoints.
